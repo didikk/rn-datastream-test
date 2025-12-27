@@ -9,10 +9,18 @@
     "start": "react-native start",
     "test": "jest"
   },
+  "codegenConfig": {
+    "name": "NativeDataStream",
+    "type": "modules",
+    "jsSrcsDir": "specs",
+    "android": {
+      "javaPackageName": "com.nativedatastream"
+    }
+  },
   "dependencies": {
     "react": "19.2.0",
     "react-native": "0.83.1",
-    "@react-native/new-app-screen": "0.83.1",
+    "react-native-error-boundary": "^3.1.0",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
